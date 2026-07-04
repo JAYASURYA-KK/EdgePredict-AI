@@ -188,6 +188,33 @@ body::before {
   }
 }
 
+@keyframes carPulse {
+  0%, 100% {
+    opacity: 0.85;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.02);
+  }
+}
+
+@keyframes lrSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.car-scan-line {
+  animation: carScanMove 0.8s linear infinite;
+}
+
+@keyframes carScanMove {
+  to {
+    stroke-dashoffset: -24;
+  }
+}
+
 /* ─── Main Layout ──────────────────────────────────────────────────── */
 .main {
   display: grid;
